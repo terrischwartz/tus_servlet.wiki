@@ -1,1 +1,4 @@
-Welcome to the tus_servlet wiki!
+# Tus Servlet Wiki
+## Additional Configuration Information
+* [[ authentication ]]
+
